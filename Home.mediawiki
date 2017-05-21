@@ -1,6 +1,6 @@
 Welcome to the MyQuickHelps wiki!
 ==IntelliJ==
-=== Fix case sensitive volume ===
+===Fix case sensitive volume===
 Edit idea.properties file
  vim ~/Library/Preferences/IdeaIC2017.1/idea.properties
 add the following line
