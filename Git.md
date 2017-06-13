@@ -1,9 +1,9 @@
 ## Git lola
 Append the following to ~/.gitconfig
-`[alias]`
+ `[alias]`
         `lol = log --graph --decorate --pretty=oneline --abbrev-commit`
         `lola = log --graph --decorate --pretty=oneline --abbrev-commit --all`
-`[color]`
+ `[color]`
         `branch = auto`
         `diff = auto`
         `interactive = auto`
