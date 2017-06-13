@@ -1,2 +1,2 @@
 # Intellij
-# Git
+# [Git](https://github.com/prabhatcraz/MyQuickHelps/wiki/Git)
